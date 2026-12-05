@@ -1,0 +1,20 @@
+# Local build output and diagnostics
+[Bb]uild/
+[Bb]uilds/
+[Oo]utputs/
+[Rr]eleases/
+bin/
+obj/
+__pycache__/
+.vs/
+.env
+.env.*
+*.asi
+*.dll
+*.exe
+*.lib
+*.obj
+*.pdb
+*.log
+*.7z
+*.zip

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><LangVersion>latest</LangVersion><Version>0.1.0</Version><Deterministic>true</Deterministic>
+ <Managed>E:/Programas/Steam/steamapps/common/Risk of Rain 2/Risk of Rain 2_Data/Managed</Managed>
+ <Core>C:/Users/Occhi/AppData/Roaming/com.kesomannen.gale/riskofrain2/profiles/Solo/BepInEx/core</Core></PropertyGroup>
+ <ItemGroup>
+ <Reference Include="RoR2"><HintPath>$(Managed)/RoR2.dll</HintPath><Private>false</Private></Reference>
+ <Reference Include="UnityEngine"><HintPath>$(Managed)/UnityEngine.dll</HintPath><Private>false</Private></Reference>
+ <Reference Include="UnityEngine.CoreModule"><HintPath>$(Managed)/UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+ <Reference Include="com.unity.multiplayer-hlapi.Runtime"><HintPath>$(Managed)/com.unity.multiplayer-hlapi.Runtime.dll</HintPath><Private>false</Private></Reference>
+ <Reference Include="BepInEx"><HintPath>$(Core)/BepInEx.dll</HintPath><Private>false</Private></Reference>
+ <Reference Include="0Harmony"><HintPath>$(Core)/0Harmony.dll</HintPath><Private>false</Private></Reference>
+ </ItemGroup>
+</Project>
